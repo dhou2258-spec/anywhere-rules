@@ -1,7 +1,7 @@
 # NAME: ChinaDomain
 # GENERATED-FOR: Anywhere Routing Rule Set
 # DESCRIPTION: 中国大陆常见域名直连
-# RULES: 877
+# RULES: 879
 # SKIPPED: 4
 # SKIPPED-TYPES: DOMAIN-WILDCARD=1, USER-AGENT=3
 # SOURCES:
@@ -450,6 +450,7 @@ routing = 1
 2, snssdk.com
 2, sohucs.com
 2, soulapp.cn
+2, ssrcdn.com
 2, suning.com
 2, szbdyd.com
 2, taobao.com
@@ -556,6 +557,7 @@ routing = 1
 2, keepcdn.com
 2, kms.03k.org
 2, ksosoft.com
+2, kuaishou.cn
 2, kwaicdn.com
 2, landian.vip
 2, leetcode.cn
